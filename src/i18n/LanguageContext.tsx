@@ -1,10 +1,12 @@
 import React, { createContext, useContext, useState, useCallback } from 'react';
 import { Language, translations, TranslationKeys } from './translations';
 
+type DeepStringRecord = { [key: string]: string | DeepStringRecord };
+
 interface LanguageContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
-  t: TranslationKeys;
+  t: typeof translations.en;
   langPrefix: string;
 }
 
