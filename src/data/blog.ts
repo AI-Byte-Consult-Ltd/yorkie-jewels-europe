@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Care',
     date: '2026-01-28',
     readTime: '12 min',
-    image: '/placeholder.svg',
+    image: '/blog/care-guide.jpg',
   },
   {
     id: '3',
