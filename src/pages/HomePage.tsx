@@ -16,8 +16,10 @@ const HomePage = () => {
   return (
     <Layout title={t.meta.homeTitle} description={t.meta.homeDesc}>
       {/* Hero */}
-      <section className="relative min-h-[80vh] flex items-center bg-linen">
-        <div className="container-wide py-24 md:py-32">
+      <section className="relative min-h-[80vh] flex items-center overflow-hidden">
+        <img src={heroImage} alt="Yorkshire Terrier in elegant European interior" className="absolute inset-0 w-full h-full object-cover" width={1920} height={1080} />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-transparent" />
+        <div className="container-wide py-24 md:py-32 relative z-10">
           <p className="text-ui text-taupe mb-6">Kostin Brod, Bulgaria</p>
           <h1 className="text-foreground max-w-3xl mb-6">{t.hero.title}</h1>
           <p className="font-body text-muted-foreground text-lg max-w-xl mb-10 leading-relaxed">
