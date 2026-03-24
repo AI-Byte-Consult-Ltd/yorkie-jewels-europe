@@ -3,7 +3,7 @@ import { useLanguage } from '@/i18n/LanguageContext';
 
 const TestimonialsPage = () => {
   const { t } = useLanguage();
-  const reviews = t.testimonials.reviews as Array<{ name: string; location: string; text: string; dogName: string }>;
+  const reviews = t.testimonials.reviews as readonly { name: string; location: string; text: string; dogName: string }[];
 
   return (
     <Layout title="Testimonials" description="Read what families across Europe say about their Yorkshire Terrier puppies from our kennel.">
