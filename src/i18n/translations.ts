@@ -146,6 +146,14 @@ export const translations = {
     testimonials: {
       title: 'Family Stories',
       subtitle: 'Hear from the families who have welcomed our puppies into their homes',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Munich, Germany', text: 'We are beyond grateful for our little Sir Theodore. From the first contact, the breeder was professional, transparent, and genuinely caring. Theodore arrived healthy, well-socialized, and already trained for basic commands. The whole experience was exceptional.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Milan, Italy', text: 'Lady Rosalind has brought so much joy to our family. The breeder provided detailed guidance on care, nutrition, and training. The puppy arrived with full documentation and in perfect health. I recommend this kennel without hesitation.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lyon, France', text: 'The attention to detail and genuine love for their dogs is evident in everything. Our puppy was beautifully prepared, and the ongoing support we receive is remarkable. A truly premium experience from start to finish.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgaria', text: 'As a local buyer, I was able to visit the kennel multiple times before making my decision. The facilities are immaculate, and the dogs are clearly raised with genuine love and care. Our Yorkshire Terrier is healthy, beautiful, and has the sweetest temperament.', dogName: 'Previous litter' },
+        { name: 'Carlos & Ana', location: 'Barcelona, Spain', text: 'We researched breeders across Europe and this kennel stood out for their transparency and commitment to health testing. Prince Arthur is everything we hoped for and more. The transport to Spain was handled perfectly.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Vienna, Austria', text: 'Exceptional breeding program. The health documentation was thorough, the pedigree information was transparent, and the puppy was clearly well-socialized. Communication throughout the process was prompt and professional.', dogName: 'Previous litter' },
+      ],
     },
     faq: {
       title: 'Frequently Asked Questions',
@@ -340,6 +348,14 @@ export const translations = {
     testimonials: {
       title: 'Семейни истории',
       subtitle: 'Чуйте от семействата, които приеха нашите кученца в домовете си',
+      reviews: [
+        { name: 'Мария и Стефан', location: 'Мюнхен, Германия', text: 'Безкрайно сме благодарни за нашия малък Сър Теодор. От първия контакт развъдчикът беше професионален, прозрачен и искрено грижовен. Теодор пристигна здрав, добре социализиран и вече обучен за основни команди. Цялото преживяване беше изключително.', dogName: 'Сър Теодор' },
+        { name: 'Джулия Роси', location: 'Милано, Италия', text: 'Лейди Розалинд донесе толкова много радост на нашето семейство. Развъдчикът предостави подробни насоки за грижи, хранене и обучение. Кученцето пристигна с пълна документация и в перфектно здраве. Препоръчвам тази развъдня без колебание.', dogName: 'Лейди Розалинд' },
+        { name: 'Пиер и Камий', location: 'Лион, Франция', text: 'Вниманието към детайлите и истинската любов към кучетата е очевидна във всичко. Нашето кученце беше прекрасно подготвено, а постоянната подкрепа, която получаваме, е забележителна. Наистина премиум преживяване от начало до край.', dogName: 'Арабела' },
+        { name: 'Елена Петрова', location: 'София, България', text: 'Като местен купувач имах възможността да посетя развъдника няколко пъти преди да взема решение. Съоръженията са безупречни, а кучетата очевидно са отглеждани с истинска любов и грижа. Нашият Йоркширски териер е здрав, красив и има най-сладкия темперамент.', dogName: 'Предишен котил' },
+        { name: 'Карлос и Ана', location: 'Барселона, Испания', text: 'Проучихме развъдници из цяла Европа и тази развъдня се открои с прозрачността си и ангажимента към здравните тестове. Принц Артър е всичко, за което се надявахме и повече. Транспортът до Испания беше организиран перфектно.', dogName: 'Принц Артър' },
+        { name: 'Томас Вебер', location: 'Виена, Австрия', text: 'Изключителна програма за развъждане. Здравната документация беше задълбочена, информацията за родословието беше прозрачна, а кученцето беше очевидно добре социализирано. Комуникацията през целия процес беше бърза и професионална.', dogName: 'Предишен котил' },
+      ],
     },
     faq: {
       title: 'Често задавани въпроси',
@@ -534,6 +550,14 @@ export const translations = {
     testimonials: {
       title: 'Истории семей',
       subtitle: 'Послушайте семьи, которые приняли наших щенков в свои дома',
+      reviews: [
+        { name: 'Мария и Стефан', location: 'Мюнхен, Германия', text: 'Мы безмерно благодарны за нашего маленького Сэра Теодора. С первого контакта заводчик был профессионален, прозрачен и искренне заботлив. Теодор прибыл здоровым, хорошо социализированным и уже обученным базовым командам. Весь опыт был исключительным.', dogName: 'Сэр Теодор' },
+        { name: 'Джулия Росси', location: 'Милан, Италия', text: 'Леди Розалинд принесла столько радости в нашу семью. Заводчик предоставил подробные рекомендации по уходу, питанию и дрессировке. Щенок прибыл с полной документацией и в отличном здоровье. Рекомендую этот питомник без колебаний.', dogName: 'Леди Розалинд' },
+        { name: 'Пьер и Камиль', location: 'Лион, Франция', text: 'Внимание к деталям и искренняя любовь к собакам очевидны во всем. Наш щенок был прекрасно подготовлен, а постоянная поддержка, которую мы получаем, замечательна. Поистине премиальный опыт от начала до конца.', dogName: 'Арабелла' },
+        { name: 'Елена Петрова', location: 'София, Болгария', text: 'Как местный покупатель, я смогла посетить питомник несколько раз перед принятием решения. Условия безупречны, а собаки явно выращены с настоящей любовью и заботой. Наш Йоркширский терьер здоров, красив и имеет самый милый характер.', dogName: 'Предыдущий помет' },
+        { name: 'Карлос и Ана', location: 'Барселона, Испания', text: 'Мы исследовали заводчиков по всей Европе, и этот питомник выделялся прозрачностью и приверженностью тестированию здоровья. Принц Артур — это все, на что мы надеялись, и даже больше. Транспортировка в Испанию была организована идеально.', dogName: 'Принц Артур' },
+        { name: 'Томас Вебер', location: 'Вена, Австрия', text: 'Исключительная программа разведения. Документация о здоровье была тщательной, информация о родословной прозрачной, а щенок был явно хорошо социализирован. Общение на протяжении всего процесса было оперативным и профессиональным.', dogName: 'Предыдущий помет' },
+      ],
     },
     faq: {
       title: 'Часто задаваемые вопросы',
@@ -728,6 +752,14 @@ export const translations = {
     testimonials: {
       title: 'Storie delle Famiglie',
       subtitle: 'Ascoltate le famiglie che hanno accolto i nostri cuccioli nelle loro case',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Monaco di Baviera, Germania', text: 'Siamo infinitamente grati per il nostro piccolo Sir Theodore. Dal primo contatto, l\'allevatore e stato professionale, trasparente e genuinamente premuroso. Theodore e arrivato sano, ben socializzato e gia addestrato per i comandi base. L\'intera esperienza e stata eccezionale.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Milano, Italia', text: 'Lady Rosalind ha portato cosi tanta gioia nella nostra famiglia. L\'allevatore ha fornito indicazioni dettagliate su cura, alimentazione e addestramento. Il cucciolo e arrivato con documentazione completa e in perfetta salute. Raccomando questo allevamento senza esitazione.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lione, Francia', text: 'L\'attenzione ai dettagli e il genuino amore per i loro cani e evidente in tutto. Il nostro cucciolo era splendidamente preparato e il supporto continuo che riceviamo e notevole. Un\'esperienza davvero premium dall\'inizio alla fine.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgaria', text: 'Come acquirente locale, ho potuto visitare l\'allevamento piu volte prima di prendere la mia decisione. Le strutture sono impeccabili e i cani sono chiaramente allevati con amore e cura genuini. Il nostro Yorkshire Terrier e sano, bello e ha il temperamento piu dolce.', dogName: 'Cucciolata precedente' },
+        { name: 'Carlos & Ana', location: 'Barcellona, Spagna', text: 'Abbiamo ricercato allevatori in tutta Europa e questo allevamento si e distinto per la trasparenza e l\'impegno nei test sanitari. Prince Arthur e tutto cio che speravamo e anche di piu. Il trasporto in Spagna e stato gestito perfettamente.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Vienna, Austria', text: 'Programma di allevamento eccezionale. La documentazione sanitaria era accurata, le informazioni sul pedigree trasparenti e il cucciolo era chiaramente ben socializzato. La comunicazione durante tutto il processo e stata rapida e professionale.', dogName: 'Cucciolata precedente' },
+      ],
     },
     faq: {
       title: 'Domande Frequenti',
@@ -922,6 +954,14 @@ export const translations = {
     testimonials: {
       title: 'Familiengeschichten',
       subtitle: 'Hoeren Sie von den Familien, die unsere Welpen in ihre Haeuser aufgenommen haben',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Muenchen, Deutschland', text: 'Wir sind unendlich dankbar fuer unseren kleinen Sir Theodore. Vom ersten Kontakt an war der Zuechter professionell, transparent und aufrichtig fuersorglich. Theodore kam gesund, gut sozialisiert und bereits fuer grundlegende Kommandos trainiert an. Die gesamte Erfahrung war aussergewoehnlich.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Mailand, Italien', text: 'Lady Rosalind hat so viel Freude in unsere Familie gebracht. Der Zuechter gab detaillierte Anleitungen zu Pflege, Ernaehrung und Training. Der Welpe kam mit vollstaendiger Dokumentation und in perfekter Gesundheit an. Ich empfehle diese Zucht ohne Zoegern.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lyon, Frankreich', text: 'Die Liebe zum Detail und die echte Zuneigung zu ihren Hunden ist in allem offensichtlich. Unser Welpe war wunderbar vorbereitet, und die fortlaufende Unterstuetzung, die wir erhalten, ist bemerkenswert. Ein wirklich erstklassiges Erlebnis von Anfang bis Ende.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgarien', text: 'Als lokale Kaeuferin konnte ich die Zucht mehrmals besuchen, bevor ich meine Entscheidung traf. Die Einrichtungen sind makellos, und die Hunde werden eindeutig mit echter Liebe und Sorgfalt aufgezogen. Unser Yorkshire Terrier ist gesund, wunderschoen und hat das suesseste Temperament.', dogName: 'Frueherer Wurf' },
+        { name: 'Carlos & Ana', location: 'Barcelona, Spanien', text: 'Wir haben Zuechter in ganz Europa recherchiert, und diese Zucht stach durch ihre Transparenz und ihr Engagement fuer Gesundheitstests hervor. Prince Arthur ist alles, was wir uns erhofft haben, und mehr. Der Transport nach Spanien wurde perfekt abgewickelt.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Wien, Oesterreich', text: 'Aussergewoehnliches Zuchtprogramm. Die Gesundheitsdokumentation war gruendlich, die Stammbauminformationen transparent und der Welpe war eindeutig gut sozialisiert. Die Kommunikation waehrend des gesamten Prozesses war prompt und professionell.', dogName: 'Frueherer Wurf' },
+      ],
     },
     faq: {
       title: 'Haeufig gestellte Fragen',
@@ -1116,6 +1156,14 @@ export const translations = {
     testimonials: {
       title: 'Historias de Familias',
       subtitle: 'Escuche a las familias que han acogido a nuestros cachorros en sus hogares',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Munich, Alemania', text: 'Estamos infinitamente agradecidos por nuestro pequeno Sir Theodore. Desde el primer contacto, el criador fue profesional, transparente y genuinamente atento. Theodore llego sano, bien socializado y ya entrenado en comandos basicos. Toda la experiencia fue excepcional.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Milan, Italia', text: 'Lady Rosalind ha traido tanta alegria a nuestra familia. El criador proporciono orientacion detallada sobre cuidados, nutricion y entrenamiento. El cachorro llego con documentacion completa y en perfecto estado de salud. Recomiendo este criadero sin dudarlo.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lyon, Francia', text: 'La atencion al detalle y el amor genuino por sus perros es evidente en todo. Nuestro cachorro estaba bellamente preparado, y el apoyo continuo que recibimos es notable. Una experiencia verdaderamente premium de principio a fin.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgaria', text: 'Como compradora local, pude visitar el criadero varias veces antes de tomar mi decision. Las instalaciones son impecables y los perros claramente se crian con amor y cuidado genuinos. Nuestro Yorkshire Terrier esta sano, es hermoso y tiene el temperamento mas dulce.', dogName: 'Camada anterior' },
+        { name: 'Carlos & Ana', location: 'Barcelona, Espana', text: 'Investigamos criadores en toda Europa y este criadero destaco por su transparencia y compromiso con las pruebas de salud. Prince Arthur es todo lo que esperabamos y mas. El transporte a Espana se manejo perfectamente.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Viena, Austria', text: 'Programa de cria excepcional. La documentacion de salud fue exhaustiva, la informacion del pedigri transparente y el cachorro estaba claramente bien socializado. La comunicacion durante todo el proceso fue rapida y profesional.', dogName: 'Camada anterior' },
+      ],
     },
     faq: {
       title: 'Preguntas Frecuentes',
