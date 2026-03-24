@@ -18,7 +18,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Buying Guide',
     date: '2026-02-15',
     readTime: '8 min',
-    image: '/placeholder.svg',
+    image: '/blog/choosing-puppy.jpg',
   },
   {
     id: '2',
@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Care',
     date: '2026-01-28',
     readTime: '12 min',
-    image: '/placeholder.svg',
+    image: '/blog/care-guide.jpg',
   },
   {
     id: '3',
@@ -38,7 +38,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Grooming',
     date: '2026-01-10',
     readTime: '10 min',
-    image: '/placeholder.svg',
+    image: '/blog/grooming-guide.jpg',
   },
   {
     id: '4',
@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Breed Info',
     date: '2025-12-20',
     readTime: '7 min',
-    image: '/placeholder.svg',
+    image: '/blog/family-life.jpg',
   },
   {
     id: '5',
@@ -58,7 +58,7 @@ export const blogPosts: BlogPost[] = [
     category: 'New Owners',
     date: '2025-12-05',
     readTime: '9 min',
-    image: '/placeholder.svg',
+    image: '/blog/prepare-home.jpg',
   },
   {
     id: '6',
@@ -68,6 +68,6 @@ export const blogPosts: BlogPost[] = [
     category: 'Buying Guide',
     date: '2025-11-15',
     readTime: '11 min',
-    image: '/placeholder.svg',
+    image: '/blog/buying-europe.jpg',
   },
 ];
