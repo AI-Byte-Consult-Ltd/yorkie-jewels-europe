@@ -752,6 +752,14 @@ export const translations = {
     testimonials: {
       title: 'Storie delle Famiglie',
       subtitle: 'Ascoltate le famiglie che hanno accolto i nostri cuccioli nelle loro case',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Monaco di Baviera, Germania', text: 'Siamo infinitamente grati per il nostro piccolo Sir Theodore. Dal primo contatto, l\'allevatore e stato professionale, trasparente e genuinamente premuroso. Theodore e arrivato sano, ben socializzato e gia addestrato per i comandi base. L\'intera esperienza e stata eccezionale.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Milano, Italia', text: 'Lady Rosalind ha portato cosi tanta gioia nella nostra famiglia. L\'allevatore ha fornito indicazioni dettagliate su cura, alimentazione e addestramento. Il cucciolo e arrivato con documentazione completa e in perfetta salute. Raccomando questo allevamento senza esitazione.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lione, Francia', text: 'L\'attenzione ai dettagli e il genuino amore per i loro cani e evidente in tutto. Il nostro cucciolo era splendidamente preparato e il supporto continuo che riceviamo e notevole. Un\'esperienza davvero premium dall\'inizio alla fine.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgaria', text: 'Come acquirente locale, ho potuto visitare l\'allevamento piu volte prima di prendere la mia decisione. Le strutture sono impeccabili e i cani sono chiaramente allevati con amore e cura genuini. Il nostro Yorkshire Terrier e sano, bello e ha il temperamento piu dolce.', dogName: 'Cucciolata precedente' },
+        { name: 'Carlos & Ana', location: 'Barcellona, Spagna', text: 'Abbiamo ricercato allevatori in tutta Europa e questo allevamento si e distinto per la trasparenza e l\'impegno nei test sanitari. Prince Arthur e tutto cio che speravamo e anche di piu. Il trasporto in Spagna e stato gestito perfettamente.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Vienna, Austria', text: 'Programma di allevamento eccezionale. La documentazione sanitaria era accurata, le informazioni sul pedigree trasparenti e il cucciolo era chiaramente ben socializzato. La comunicazione durante tutto il processo e stata rapida e professionale.', dogName: 'Cucciolata precedente' },
+      ],
     },
     faq: {
       title: 'Domande Frequenti',
