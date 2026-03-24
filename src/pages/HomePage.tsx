@@ -121,11 +121,11 @@ const HomePage = () => {
         <div className="container-wide">
           <h2 className="text-foreground text-center mb-16">{t.home.testimonialsTitle}</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {testimonials.slice(0, 3).map(test => (
-              <div key={test.id} className="border border-border p-8">
-                <p className="font-body text-sm text-muted-foreground leading-relaxed mb-6 italic">"{test.text}"</p>
-                <p className="text-ui text-foreground text-xs">{test.name}</p>
-                <p className="font-body text-xs text-taupe mt-1">{test.location}</p>
+            {(t.testimonials.reviews as readonly { name: string; location: string; text: string }[]).slice(0, 3).map((review, i) => (
+              <div key={i} className="border border-border p-8">
+                <p className="font-body text-sm text-muted-foreground leading-relaxed mb-6 italic">"{review.text}"</p>
+                <p className="text-ui text-foreground text-xs">{review.name}</p>
+                <p className="font-body text-xs text-taupe mt-1">{review.location}</p>
               </div>
             ))}
           </div>
