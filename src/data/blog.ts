@@ -68,6 +68,6 @@ export const blogPosts: BlogPost[] = [
     category: 'Buying Guide',
     date: '2025-11-15',
     readTime: '11 min',
-    image: '/placeholder.svg',
+    image: '/blog/buying-europe.jpg',
   },
 ];
