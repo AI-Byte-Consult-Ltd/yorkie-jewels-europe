@@ -3,7 +3,6 @@ import { useLanguage } from '@/i18n/LanguageContext';
 import heroImage from '@/assets/hero-yorkie.jpg';
 import { Link } from 'react-router-dom';
 import { getAvailablePuppies, getMothers, getFathers } from '@/data/dogs';
-import { testimonials } from '@/data/testimonials';
 import DogCard from '@/components/dogs/DogCard';
 import { Heart, Shield, Star, Users } from 'lucide-react';
 
