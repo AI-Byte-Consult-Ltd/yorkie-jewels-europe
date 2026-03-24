@@ -1,12 +1,10 @@
 import React, { createContext, useContext, useState, useCallback } from 'react';
-import { Language, translations, TranslationKeys } from './translations';
-
-type DeepStringRecord = { [key: string]: string | DeepStringRecord };
+import { Language, translations } from './translations';
 
 interface LanguageContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
-  t: typeof translations.en;
+  t: (typeof translations)['en'];
   langPrefix: string;
 }
 
@@ -27,7 +25,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     document.documentElement.lang = lang;
   }, []);
 
-  const t = translations[language];
+  const t = translations[language] as (typeof translations)['en'];
   const langPrefix = language === 'en' ? '' : `/${language}`;
 
   return (
