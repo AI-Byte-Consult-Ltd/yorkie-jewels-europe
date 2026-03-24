@@ -954,6 +954,14 @@ export const translations = {
     testimonials: {
       title: 'Familiengeschichten',
       subtitle: 'Hoeren Sie von den Familien, die unsere Welpen in ihre Haeuser aufgenommen haben',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Muenchen, Deutschland', text: 'Wir sind unendlich dankbar fuer unseren kleinen Sir Theodore. Vom ersten Kontakt an war der Zuechter professionell, transparent und aufrichtig fuersorglich. Theodore kam gesund, gut sozialisiert und bereits fuer grundlegende Kommandos trainiert an. Die gesamte Erfahrung war aussergewoehnlich.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Mailand, Italien', text: 'Lady Rosalind hat so viel Freude in unsere Familie gebracht. Der Zuechter gab detaillierte Anleitungen zu Pflege, Ernaehrung und Training. Der Welpe kam mit vollstaendiger Dokumentation und in perfekter Gesundheit an. Ich empfehle diese Zucht ohne Zoegern.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lyon, Frankreich', text: 'Die Liebe zum Detail und die echte Zuneigung zu ihren Hunden ist in allem offensichtlich. Unser Welpe war wunderbar vorbereitet, und die fortlaufende Unterstuetzung, die wir erhalten, ist bemerkenswert. Ein wirklich erstklassiges Erlebnis von Anfang bis Ende.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgarien', text: 'Als lokale Kaeuferin konnte ich die Zucht mehrmals besuchen, bevor ich meine Entscheidung traf. Die Einrichtungen sind makellos, und die Hunde werden eindeutig mit echter Liebe und Sorgfalt aufgezogen. Unser Yorkshire Terrier ist gesund, wunderschoen und hat das suesseste Temperament.', dogName: 'Frueherer Wurf' },
+        { name: 'Carlos & Ana', location: 'Barcelona, Spanien', text: 'Wir haben Zuechter in ganz Europa recherchiert, und diese Zucht stach durch ihre Transparenz und ihr Engagement fuer Gesundheitstests hervor. Prince Arthur ist alles, was wir uns erhofft haben, und mehr. Der Transport nach Spanien wurde perfekt abgewickelt.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Wien, Oesterreich', text: 'Aussergewoehnliches Zuchtprogramm. Die Gesundheitsdokumentation war gruendlich, die Stammbauminformationen transparent und der Welpe war eindeutig gut sozialisiert. Die Kommunikation waehrend des gesamten Prozesses war prompt und professionell.', dogName: 'Frueherer Wurf' },
+      ],
     },
     faq: {
       title: 'Haeufig gestellte Fragen',
