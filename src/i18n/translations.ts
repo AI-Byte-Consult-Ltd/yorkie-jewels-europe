@@ -1156,6 +1156,14 @@ export const translations = {
     testimonials: {
       title: 'Historias de Familias',
       subtitle: 'Escuche a las familias que han acogido a nuestros cachorros en sus hogares',
+      reviews: [
+        { name: 'Maria & Stefan', location: 'Munich, Alemania', text: 'Estamos infinitamente agradecidos por nuestro pequeno Sir Theodore. Desde el primer contacto, el criador fue profesional, transparente y genuinamente atento. Theodore llego sano, bien socializado y ya entrenado en comandos basicos. Toda la experiencia fue excepcional.', dogName: 'Sir Theodore' },
+        { name: 'Giulia Rossi', location: 'Milan, Italia', text: 'Lady Rosalind ha traido tanta alegria a nuestra familia. El criador proporciono orientacion detallada sobre cuidados, nutricion y entrenamiento. El cachorro llego con documentacion completa y en perfecto estado de salud. Recomiendo este criadero sin dudarlo.', dogName: 'Lady Rosalind' },
+        { name: 'Pierre & Camille', location: 'Lyon, Francia', text: 'La atencion al detalle y el amor genuino por sus perros es evidente en todo. Nuestro cachorro estaba bellamente preparado, y el apoyo continuo que recibimos es notable. Una experiencia verdaderamente premium de principio a fin.', dogName: 'Arabella' },
+        { name: 'Elena Petrova', location: 'Sofia, Bulgaria', text: 'Como compradora local, pude visitar el criadero varias veces antes de tomar mi decision. Las instalaciones son impecables y los perros claramente se crian con amor y cuidado genuinos. Nuestro Yorkshire Terrier esta sano, es hermoso y tiene el temperamento mas dulce.', dogName: 'Camada anterior' },
+        { name: 'Carlos & Ana', location: 'Barcelona, Espana', text: 'Investigamos criadores en toda Europa y este criadero destaco por su transparencia y compromiso con las pruebas de salud. Prince Arthur es todo lo que esperabamos y mas. El transporte a Espana se manejo perfectamente.', dogName: 'Prince Arthur' },
+        { name: 'Thomas Weber', location: 'Viena, Austria', text: 'Programa de cria excepcional. La documentacion de salud fue exhaustiva, la informacion del pedigri transparente y el cachorro estaba claramente bien socializado. La comunicacion durante todo el proceso fue rapida y profesional.', dogName: 'Camada anterior' },
+      ],
     },
     faq: {
       title: 'Preguntas Frecuentes',
