@@ -48,7 +48,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Breed Info',
     date: '2025-12-20',
     readTime: '7 min',
-    image: '/placeholder.svg',
+    image: '/blog/family-life.jpg',
   },
   {
     id: '5',
