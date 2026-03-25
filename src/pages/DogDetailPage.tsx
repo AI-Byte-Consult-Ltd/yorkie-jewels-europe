@@ -127,9 +127,29 @@ const DogDetailPage = () => {
 
               {/* CTA */}
               {dog.role === 'puppy' && dog.status === 'available' && (
-                <Link to="/reservation" className="block w-full text-center px-8 py-4 bg-foreground text-background text-ui hover:bg-primary hover:text-primary-foreground transition-all">
-                  {t.dog.reserve}
-                </Link>
+                <div className="space-y-3">
+                  <Link to="/reservation" className="block w-full text-center px-8 py-4 bg-foreground text-background text-ui hover:bg-primary hover:text-primary-foreground transition-all">
+                    {t.dog.reserve}
+                  </Link>
+                  <div className="grid grid-cols-2 gap-3">
+                    <button
+                      onClick={() => window.open('https://buy.stripe.com/CHANGE_ME', '_blank')}
+                      className="flex items-center justify-center gap-2 px-6 py-3 bg-primary text-primary-foreground text-ui hover:bg-primary/90 transition-all"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+                      Pay by Card
+                    </button>
+                    <a
+                      href="https://revolut.me/CHANGE_ME"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-2 px-6 py-3 border border-border text-foreground text-ui hover:bg-accent hover:text-accent-foreground transition-all"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
+                      Pay by Revolut
+                    </a>
+                  </div>
+                </div>
               )}
               {dog.role !== 'puppy' && (
                 <Link to="/contact" className="block w-full text-center px-8 py-4 border border-foreground text-foreground text-ui hover:bg-foreground hover:text-background transition-all">
