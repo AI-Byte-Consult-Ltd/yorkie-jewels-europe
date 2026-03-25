@@ -18,6 +18,7 @@ const Layout: React.FC<LayoutProps> = ({ children, title, description }) => {
         {children}
       </main>
       <Footer />
+      <ChatWidget />
     </>
   );
 };
