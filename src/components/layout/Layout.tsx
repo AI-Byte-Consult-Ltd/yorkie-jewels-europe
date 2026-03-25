@@ -1,6 +1,7 @@
 import Header from './Header';
 import Footer from './Footer';
 import SEOHead from '@/components/seo/SEOHead';
+import ChatWidget from '@/components/chat/ChatWidget';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -17,6 +18,7 @@ const Layout: React.FC<LayoutProps> = ({ children, title, description }) => {
         {children}
       </main>
       <Footer />
+      <ChatWidget />
     </>
   );
 };
